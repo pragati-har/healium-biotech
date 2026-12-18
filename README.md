@@ -33,7 +33,6 @@ The repository uses `@netlify/plugin-nextjs` for the Next.js application and `ne
 4. Set these variables in Netlify:
    - `MONGODB_URI`
    - `MONGODB_DB_NAME=healium_biotech`
-   - `MONGODB_COLLECTION_NAME=referral_submissions`
    - `SITE_URL=https://your-production-domain`
 5. Set public contact variables from `.env.example` only if they differ from the supplied Healium Biotech values.
 
